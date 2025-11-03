@@ -1,0 +1,295 @@
+ * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+   
+    body {
+        font-family: "Candal", sans-serif;
+        height: 100vh;
+        background-color: #001840;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+    }
+
+    .container {
+        position: relative;
+        width: 900px;
+        min-height: 600px;
+        height: auto;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 20px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+        backdrop-filter: blur(10px);
+        display: flex
+    }
+
+    .welcome-section {
+        flex: 1;
+        background-color: #F5C400;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        text-align: center;
+        padding: 40px;
+        transition: transform 0.5s ease-in-out;
+        transform: translateX(0);
+        z-index: 2;
+    }
+
+    .welcome-section h1 {
+        font-size: 2.5em;
+        margin-bottom: 20px;
+        opacity: 0;
+        animation: slideIn 0.5s ease-out 0s forwards;
+    }
+
+    .welcome-section p {
+        font-size: 1.2em;
+        line-height: 1.6;
+        opacity: 0;
+        animation: slideIn 0.3s ease-out 0.3s forwards;
+    }
+
+    .toggle-btn {
+        margin-top: 30px;
+        padding: 12px 30px;
+        background-color: #102a71;
+        color: white;
+        border-radius: 25px;
+        cursor: pointer;
+        font-size: 1em;
+        transition: all 0.3s ease;
+        opacity: 0;
+        animation: slideIn 0.5s ease-out 0.5s forwards;
+    }
+
+    .toggle-btn:hover {
+        background-color: #FFDC5F;
+        transform: translateY(-2px);
+    }
+
+    .form-box {
+        flex: 1;
+        background: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #333;
+        text-align: center;
+        padding: 40px;
+        z-index: 1;
+        transition: transform 0.3s ease-in-out;
+        transform: translateX(0);
+    }
+
+    .form-content {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .form-content h2 {
+        font-size: 2em;
+        margin-bottom: 10px;
+        color: #a961b3ff;
+        opacity: 0;
+        animation: slideUp 0.3s ease-out 0.3s forwards;
+    }
+
+    .form-content p {
+        margin-bottom: 30px;
+        color: #666;
+        opacity: 0;
+        animation: slideUp 0.3s ease-out 0.3s forwards;
+    }
+
+    .form-group {
+        margin-bottom: 20px;
+        text-align: left;
+        opacity: 0;
+        animation: slideUp 0.5s ease-out 0.3s forwards;
+    }
+
+    .form-group label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: 600;
+        color: #333;
+    }
+
+    .form-group input {
+        width: 100%;
+        padding: 12px 15px;
+        border: 2px solid #e1e5e9;
+        border-radius: 8px;
+        font-size: 1em;
+        transition: all 0.3s ease;
+        background: #f8f9fa;
+    }
+
+    .form-group input:focus {
+        outline: none;
+        border-color: #667eea;
+        background: white;
+        box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    }
+
+    .submit-btn {
+        width: 100%;
+        padding: 12px;
+        background-color: #001840;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 1em;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        margin-top: 10px;
+        opacity: 0;
+        animation: slideUp 0.6s ease-out 0.5s forwards;
+    }
+
+    .submit-btn:hover {
+        transform: translateY(-2px);
+        background-color: #FFDC5F;
+        box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+    }
+
+    .form-toggle a {
+        color: #667eea;
+        text-decoration: none;
+        font-weight: 600;
+    }
+
+    .form-toggle a:hover {
+        text-decoration: underline;
+    }
+    .container.login-mode .form-box {
+        transform: translateX(-100%);
+    }
+
+    .container.login-mode .welcome-section {
+        transform: translateX(100%);
+    }
+    #register-form h2 {
+        margin-bottom: 10px;
+    }
+     #register-form p {
+        margin-bottom: 30px;
+    }
+    #login-form h2 {
+        margin-bottom: 10px;
+    }
+    #login-form p {
+        margin-bottom: 30px;
+    }
+
+    .container.reset-mode {
+    left: 50%;
+    top: 50%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    width: 800px;
+}
+
+.container.reset-mode .welcome-section,
+.container.reset-mode .form-box {
+    transform: translateX(0);
+}
+
+.container.reset-mode .toggle-btn {
+    display: none;
+}
+
+.message-box {
+    margin-bottom: 20px;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 500;
+    text-align: left;
+}
+
+.message-box.success-message {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+.message-box.error-message {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.message {
+    margin-bottom: 20px;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.success-message {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.error-message {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+    @keyframes slideIn {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @keyframes slideUp {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @keyframes formAppear {
+        from {
+            opacity: 0;
+            visibility: hidden;
+            transform: translateX(20px);
+        }
+        to {
+            opacity: 1;
+            visibility: visible;
+            transform: translateX(0);
+        }
+    }
+
+    @media (max-width: 768px) {
+        .container {
+            width: 95%;
+            height: 100vh;
+            border-radius: 0;
+        }
+
+        .welcome-section,
+        .form-box {
+            width: 100%;
+            position: relative;
+        }
+    }

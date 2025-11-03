@@ -1,0 +1,256 @@
+body {
+  margin: 0;
+  font-family: "Candal", sans-serif;
+  background: #eac84f;
+}
+.sidebar {
+  width: 100px;
+  background: #0d2633;
+  padding: 50px 20px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: fixed;
+}
+.nav-icons {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-icons li {
+  color: #bdc3c7;
+  font-size: 40px;
+  margin: 80px 0;
+  cursor: pointer;
+  margin-bottom: 100px;
+}
+.nav-icons a {
+  color: inherit;
+  text-decoration: none;
+}
+.nav-icons li.active a {
+  color: #F5C400;
+}
+.logo img {
+  width: 90px;
+  height: 130px;
+  object-fit: contain;
+}
+main.complaint {
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.page-header .intro h1 {
+  font-size: 60px;
+  font-weight: bold;
+  color: #003f66;
+  margin-bottom: 10px;
+}
+
+.page-header .intro p {
+  font-size: 25px;
+  color: #003f66;
+  margin-bottom: 30px;
+}
+
+.form-columns {
+  display: flex;
+  gap: 90px;
+  flex-wrap: wrap;
+}
+
+.form-section,
+.evidence-section {
+  flex: 1;
+  min-width: 300px;
+}
+
+.complaint-form,
+.evidence-form {
+  background-color: #fbf6d4;
+  padding: 30px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.complaint-form h2,
+.evidence-form h2 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #003f66;
+  margin-bottom: 2px;
+  margin-top: 2px;
+}
+
+.complaint-form p,
+.evidence-form p {
+  font-size: 16px;
+  color: #003f66;
+  margin-top: 2px;
+  margin-bottom: 2px;
+}
+
+input[type="text"],
+input[type="date"],
+select,
+textarea {
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  resize: none;
+}
+
+input[type="file"] {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #fff;
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 15px;
+  color: #444;
+}
+
+button {
+  padding: 12px;
+  font-size: 18px;
+  background-color: #003f66;
+  color: #FFFDF0;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.file-preview {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #eaeaea;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.file-preview span {
+  flex: 1;
+  font-weight: bold;
+}
+
+.file-preview a {
+  color: #003f66;
+  text-decoration: underline;
+}
+
+#removeFile {
+  background: none;
+  border: none;
+  font-size: 20px;
+  color: #c00;
+  cursor: pointer;
+}
+.checkbox-group span {
+    color: #003f66;
+}
+.popup-warning {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #ff4d4d;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  z-index: 9999;
+}
+.logout-modal {
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logout-modal-content {
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  max-width: 400px;
+  width: 90%;
+}
+
+.logout-modal-content h3 {
+  margin-bottom: 15px;
+  color: #333;
+  font-size: 20px;
+}
+
+.logout-modal-content p {
+  margin-bottom: 25px;
+  color: #666;
+  font-size: 16px;
+}
+
+.logout-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.btn-confirm, .btn-cancel {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn-confirm {
+  background-color: #dc3545;
+  color: white;
+}
+
+.btn-confirm:hover {
+  background-color: #c82333;
+}
+
+.btn-cancel {
+  background-color: #6c757d;
+  color: white;
+}
+
+.btn-cancel:hover {
+  background-color: #5a6268;
+}
+
+.logout-item {
+  margin-top: auto; 
+}
+
+.logout-item a {
+  color: #dc3545;
+}
+
+.logout-item a:hover {
+  color: #c82333;
+}

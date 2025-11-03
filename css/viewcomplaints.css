@@ -1,0 +1,306 @@
+body {
+  margin: 0;
+  font-family: "Candal", sans-serif;
+  background: #eac84f;
+}
+
+.sidebar {
+  width: 100px;
+  background: #0d2633;
+  padding: 50px 20px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: fixed;
+}
+
+.logo img {
+  width: 90px;
+  height: 130px;
+  object-fit: contain;
+}
+
+.nav-icons {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-icons li {
+  color: #bdc3c7;
+  font-size: 40px;
+  margin: 80px 0;
+  cursor: pointer;
+  margin-bottom: 100px;
+}
+
+.nav-icons a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.nav-icons li.active a {
+  color: #F5C400;
+}
+
+.dashboard {
+  margin-left: 190px;
+  padding: 40px;
+}
+
+.complaints-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.complaints-header h2 {
+  font-size: 60px;
+  color: #003f66;
+  margin: 0;
+}
+
+.sort-filter {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.sort-filter label {
+  font-size: 18px;
+  color: #003f66;
+  margin-bottom: 5px;
+}
+
+.sort-filter select {
+  padding: 8px 12px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.popup-note {
+  font-style: italic;
+  color: #003f66;
+  margin: 20px 0;
+}
+
+.complaints-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.complaint-card {
+  background: #fbf6d4;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  position: relative;
+  font-size: 20px;
+  color: #003f66;
+}
+
+.status-btn {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  color: white;
+  cursor: default;
+}
+
+.status-btn.resolved { background-color: #2ecc71; }
+.status-btn.pending { background-color: #f39c12; }
+.status-btn.declined { background-color: #e74c3c; }
+
+.logout-modal {
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logout-modal-content {
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  max-width: 400px;
+  width: 90%;
+}
+
+.logout-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.btn-confirm, .btn-cancel {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn-confirm {
+  background-color: #dc3545;
+  color: white;
+}
+
+.btn-confirm:hover {
+  background-color: #c82333;
+}
+
+.btn-cancel {
+  background-color: #6c757d;
+  color: white;
+}
+
+.btn-cancel:hover {
+  background-color: #5a6268;
+}
+
+.logout-item {
+  margin-top: auto;
+}
+
+.logout-item a {
+  color: #dc3545;
+}
+
+.logout-item a:hover {
+  color: #c82333;
+}
+.students-table {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      margin-top: 30px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th {
+      background: #2b3a67;
+      color: white;
+      padding: 15px;
+      text-align: left;
+      font-weight: 600;
+    }
+    td {
+      padding: 15px;
+      border-bottom: 1px solid #eee;
+    }
+    tr:hover {
+      background: #f9f9f9;
+      cursor: pointer;
+    }
+    .view-btn {
+      background: #2b3a67;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .view-btn:hover {
+      background: #3e4a80;
+    }
+    .status-badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: bold;
+      margin: 0 4px;
+    }
+    .badge-pending { background: #ffa500; color: white; }
+    .badge-in-progress { background: #3498db; color: white; }
+    .badge-resolved { background: #27ae60; color: white; }
+    .badge-declined { background: #e74c3c; color: white; }
+    
+    .page-title {
+      color: #2b3a67;
+      font-size: 32px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+    
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.6);
+      overflow-y: auto;
+    }
+    .modal-content {
+      background: white;
+      margin: 50px auto;
+      padding: 30px;
+      border-radius: 15px;
+      width: 80%;
+      max-width: 1000px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    }
+    .close {
+      float: right;
+      font-size: 28px;
+      font-weight: bold;
+      cursor: pointer;
+      color: #888;
+    }
+    .close:hover {
+      color: #e74c3c;
+    }
+    .student-header {
+      border-bottom: 2px solid #2b3a67;
+      padding-bottom: 20px;
+      margin-bottom: 20px;
+    }
+    .student-header h2 {
+      color: #2b3a67;
+      margin: 0 0 10px 0;
+    }
+    .complaint-item {
+      background: #f9f9f9;
+      padding: 20px;
+      margin: 15px 0;
+      border-radius: 10px;
+      border-left: 4px solid #2b3a67;
+    }
+    .complaint-item h3 {
+      color: #2b3a67;
+      margin: 0 0 10px 0;
+    }
+    .complaint-meta {
+      color: #666;
+      font-size: 13px;
+      margin-bottom: 10px;
+    }
+    .no-complaints {
+      text-align: center;
+      padding: 40px;
+      color: #999;
+      font-style: italic;
+    }
