@@ -1,8 +1,8 @@
 <?php
 $servername = "localhost";
-$username = "root";
-$password = "";
-$dbname = "voiceit";
+$username = "u967494580_Voiceit";
+$password = "8d#Sfk@Ib";
+$dbname = "u967494580_Voiceit";
 
 $conn = new mysqli($servername, $username, $password, $dbname);
 if ($conn->connect_error) {

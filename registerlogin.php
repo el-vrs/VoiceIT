@@ -5,7 +5,7 @@ use PHPMailer\PHPMailer\PHPMailer;
 use PHPMailer\PHPMailer\Exception;
 
 // DB connection
-$conn = new mysqli("localhost", "root", "", "voiceit");
+$conn = new mysqli("localhost", "u967494580_Voiceit", "8d#Sfk@Ib", "u967494580_Voiceit");
 if ($conn->connect_error) {
     die("Connection failed: " . $conn->connect_error);
 }

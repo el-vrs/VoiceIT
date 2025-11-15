@@ -18,16 +18,16 @@
 
     <ul class="nav-icons">
     <li class="<?= ($currentPage == 'userdashboard.php') ? 'active' : '' ?>">
-        <a href="http://localhost/voiceit/userdashboard.php"><i class="fas fa-house"></i></a>
+        <a href="http://voiceit.space/voiceit/userdashboard.php"><i class="fas fa-house"></i></a>
     </li>
     <li class="<?= ($currentPage == 'history.php') ? 'active' : '' ?>">
-        <a href="http://localhost/voiceit/history.php"><i class="fas fa-clock-rotate-left"></i></a>
+        <a href="http://voiceit.space/voiceit/history.php"><i class="fas fa-clock-rotate-left"></i></a>
     </li>
     <li class="<?= ($currentPage == 'complaint.php') ? 'active' : '' ?>">
-        <a href="http://localhost/voiceit/complaint.php"><i class="fas fa-file-lines"></i></a>
+        <a href="http://voiceit.space/voiceit/complaint.php"><i class="fas fa-file-lines"></i></a>
     </li>
      <li class="<?= ($currentPage == 'reports.php') ? 'active' : '' ?>">
-        <a href="http://localhost/voiceit/reports.php"><i class="fas fa-folder"></i></a>
+        <a href="http://voiceit.space/voiceit/reports.php"><i class="fas fa-folder"></i></a>
     </li>
     <li class="logout-item">
       <a href="#" id="logoutBtn"><i class="fas fa-sign-out"></i></a>

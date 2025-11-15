@@ -7,9 +7,10 @@ if (!isset($_SESSION['admin_id'])) {
 
 
 $servername = "localhost";
-$db_username = "root";
-$db_password = "";
-$dbname = "voiceit";
+$db_username = "u967494580_Voiceit";
+$db_password = "8d#Sfk@Ib";
+$dbname = "u967494580_Voiceit";
+
 
 $conn = new mysqli($servername, $db_username, $db_password, $dbname);
 if ($conn->connect_error) {
